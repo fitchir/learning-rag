@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ia-101",
+    "repository": "ia",
+    "section": "RAG",
+    "question": "Quelles bibliothèques Python faut-il installer pour le premier RAG pipeline ?",
+    "answer": "Le projet est géré avec uv. On installe requests pour les requêtes HTTP, minsearch pour la keyword search, openai pour le client de l'API du modèle, python-dotenv pour charger le fichier .env et jupyter pour exécuter le notebook.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.1-rag/3.1.1-premier-rag.md"
+  },
+  {
+    "id": "ia-102",
+    "repository": "ia",
+    "section": "RAG",
+    "question": "Quel modèle OpenAI est utilisé dans le module RAG ?",
+    "answer": "Le module utilise gpt-5.4-mini : il suffit pour rédiger des réponses à partir de quelques fiches, avec un coût par appel réduit. gpt-5.4 est le modèle le plus performant et gpt-5.4-nano le plus léger.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.1-rag/3.1.1-premier-rag.md"
+  },
+  {
+    "id": "ia-103",
+    "repository": "ia",
+    "section": "RAG",
+    "question": "Quelle est la différence entre le filtre et le boosting dans la recherche ?",
+    "answer": "Le filtre décide quels documents sont admissibles, par exemple seulement ceux du dépôt ia. Le boosting donne davantage de poids à un champ, comme question, et influence seulement le classement des résultats.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.1-rag/3.1.1-premier-rag.md"
+  }
+]
